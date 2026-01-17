@@ -1,9 +1,12 @@
+//General Task class
 public class Task {
 
     //Name of Task
     private String name;
     //Description of Task
     private String description;
+    //Task id
+    private int id;
 
     //Float array for 7 day of week: T is task needs to be completed on Day, F if doesnt need to be completed
     private float[] active_days = new float[7];
