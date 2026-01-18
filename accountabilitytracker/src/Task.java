@@ -39,4 +39,11 @@ public class Task {
         this.active_days = active_days;
     }
 
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
 }
